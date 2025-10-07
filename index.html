@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>IT Asset Tracker</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>IT Asset Tracker</h1>
+    <form id="asset-form">
+      <input id="name" placeholder="Name" required />
+      <input id="category" placeholder="Category" />
+      <input id="serial" placeholder="Serial" />
+      <input id="assigned" placeholder="Assigned To" />
+      <input id="purchase" type="date" />
+      <select id="status">
+        <option>In Stock</option>
+        <option>In Use</option>
+        <option>Retired</option>
+      </select>
+      <textarea id="notes" placeholder="Notes"></textarea>
+      <button type="submit">Add Asset</button>
+    </form>
+    <table id="assets-table">
+      <thead><tr><th>ID</th><th>Name</th><th>Category</th><th>Status</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
